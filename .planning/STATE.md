@@ -1,62 +1,61 @@
 ---
 gsd_state_version: "1.0"
+milestone: v1.0
 status: Awaiting next milestone
-stopped_at: Phase 03 complete — all phases complete
-last_updated: "2026-11-29T00:10:56.826Z"
+stopped_at: Phase 03 complete — all phases complete (milestone v1.0 archived)
+last_updated: "2026-11-29T00:38:46.055Z"
 last_activity: 2026-11-28
-last_activity_desc: Milestone v1.0 completed and archived
-state_head: a7770ba676e39d6a7847b4c31abcc51cb110fdc1
+state_head: 7d9ce0f49a297a2ac375757862bb4d23464e8237
 progress:
-  total_phases: 3
-  completed_phases: 3
+  total_phases: 0
+  completed_phases: 0
   total_plans: 4
   completed_plans: 4
-  percent: 100
 current_phase: 03
+last_activity_desc: Milestone v1.0 completed and archived
 ---
 
 # Project State
 
 ## Project Reference
 
-See: .planning/PROJECT.md (updated 2026-09-06)
+See: .planning/PROJECT.md (updated 2026-11-28 after v1.0 milestone)
 
-**Core value:** The 3090 always comes back serving requests after a reboot, in whichever mode was last selected — single-user as the safe default.
-**Current focus:** Phase 03 — Boot Autostart
+**Core value:** The 3090 always comes back serving requests after a reboot, in whichever mode (single-user or batch) was last selected — with batch as the safe default.
+**Current focus:** Planning the next milestone
 
 ## Current Position
 
 Phase: Milestone v1.0 complete
 Plan: —
 Status: Awaiting next milestone
-Last activity: 2026-11-28 — Milestone v1.0 completed and archived
+Last activity: 2026-11-28
 
 ## Progress
 
 | Phase | Status | Plans | Progress |
 |-------|--------|-------|----------|
 | 1. Bring the Stack Up | ✓ | 1/1 | 100% |
-| 2. Explicit Mode Switching | ◷ verifying (UAT 1/14) | 1/1 plans, verification pending | — |
-| 3. Boot Autostart | ○ | 0/? | 0% |
+| 2. Explicit Mode Switching | ✓ | 1/1 | 100% |
+| 3. Boot Autostart | ✓ | 2/2 | 100% |
 
 ## Accumulated Context
 
 ### Decisions
 
-Decisions are logged in PROJECT.md Key Decisions table. Phase 2 decisions (D-01..D-07)
-live in `.planning/phases/02-explicit-mode-switching/02-CONTEXT.md`.
+Decisions are logged in PROJECT.md Key Decisions table. v1.0 Phase 2 decisions (D-01..D-07) live in
+the archived `.planning/milestones/v1.0-phases/02-explicit-mode-switching/02-CONTEXT.md`.
 
 ### Blockers/Concerns
 
-- Phase 2 executor note (A-2, recorded in 02-01-PLAN.md): Compose does not forward host-shell
-  `KV_MEM` exports into containers for this compose file; the KV pin outcome is guaranteed by
-  `single-user/start_qwen.sh`'s identical default. Do not "fix" via docker-compose.yml/.env edits.
+- (none open — v1.0 closed 2026-11-28; the Phase 2 KV_MEM note is resolved and archived in
+  `.planning/milestones/v1.0-phases/02-explicit-mode-switching/02-01-PLAN.md`)
 
 ## Session Continuity
 
-Last session: 2026-09-17T13:02:39.407Z
-Stopped at: Phase 03 complete — all phases complete
-Resume file: .planning/phases/03-boot-autostart/03-CONTEXT.md
+Last session: 2026-11-28 (v1.0 closeout)
+Stopped at: Phase 03 complete — all phases complete (milestone v1.0 archived)
+Resume file: none (v1.0 phases are archived under `.planning/milestones/v1.0-phases/`)
 
 ## Performance Metrics
 
