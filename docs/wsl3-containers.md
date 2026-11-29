@@ -1,7 +1,10 @@
 # WSL 3 native containers: migration guidance
 
-*Status: proposal. This is guidance for whoever picks the work up next, not an
-API contract. It deliberately avoids versions, flag names, sizes and
+*Status: parked, fork-local proposal. This deployment runs Docker in WSL2 (the
+v1.0-verified path) and stays there; this note is guidance for whoever picks
+the WSL 3 migration work up next, not an API contract and not an active plan.
+It is parked as a backlog entry in `.planning/ROADMAP.md` and becomes work
+only if it is promoted. It deliberately avoids versions, flag names, sizes and
 performance numbers: those belong to the machine and the runtime build in
 front of you, and they will have moved by the time you read this.*
 

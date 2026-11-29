@@ -15,5 +15,16 @@
 
 </details>
 
+## Backlog
+
+### Phase 999.1: WSL 3 native-container migration (BACKLOG)
+
+**Goal:** Migrate the Windows path from Docker-in-WSL2 to the WSL 3 native container runtime, only after the validation gates in `docs/wsl3-containers.md` pass. Parked: the current deployment stays Docker in WSL2.
+**Requirements:** TBD
+**Plans:** 0 plans
+
+Plans:
+- [ ] TBD (promote with /gsd-review-backlog when ready)
+
 ---
 *Roadmap created: 2026-09-06*
