@@ -4,9 +4,9 @@
   "milestone": null,
   "phases": [],
   "next": {
-    "command": "/gsd:new-milestone",
+    "command": "/gsd-new-milestone",
     "label": "Start a new milestone",
     "reason": "All phases complete — start a new milestone"
   },
-  "updated_at": "2026-09-18T22:56:38.154Z"
+  "updated_at": "2026-11-29T00:10:56.834Z"
 }
