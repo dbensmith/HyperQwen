@@ -47,6 +47,11 @@ docker compose --profile single up -d     # one or a few people chatting
 docker compose --profile batch  up -d     # API backend, many concurrent requests
 ```
 
+> **1Password?** This fork's default `.env` is generated from the committed
+> `.env.tmpl`: `op inject -i .env.tmpl -o .env`. If yours came from that, skip
+> the `cp` line — it clobbers the generated file. `.env.example` is the manual,
+> no-1Password fallback.
+
 First start pulls the image (9.5 GB) and requantizes the model (~20 GB, once,
 into `./models`), then serves on `:18020`. One GPU runs one mode at a time.
 While the model downloads, compose shows `prepare-1 Waiting` and the server
