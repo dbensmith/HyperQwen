@@ -3,9 +3,9 @@ gsd_state_version: "1.0"
 milestone: v1.0
 status: Awaiting next milestone
 stopped_at: Phase 03 complete — all phases complete (milestone v1.0 archived)
-last_updated: "2026-11-29T17:45:15.400Z"
+last_updated: "2026-12-21T19:07:16.445Z"
 last_activity: 2026-11-29
-state_head: 834db4a22ca6e75515c428dbd2188db72327ae25
+state_head: c1eff37474aa753557ab2bf4fa153bffccba74d6
 progress:
   total_phases: 0
   completed_phases: 0
@@ -67,6 +67,7 @@ Resume file: none (v1.0 phases are archived under `.planning/milestones/v1.0-pha
 
 | # | Description | Date | Commit | Directory |
 |---|-------------|------|--------|-----------|
+| 1 | Merge upstream qwen3.8/qwen4 restructure; retarget host scripts to qwen4 | 2026-12-21 | c1eff37 | — |
 
 ## Operator Next Steps
 
